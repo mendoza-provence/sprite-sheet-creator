@@ -2,6 +2,8 @@
 
 Sprite sheet generator for 2D pixel art characters and maps. Built with [fal.ai](https://fal.ai).
 
+**Want to test a character prompt or image first?** [Try Sprite Sheet Creator online](https://socialistic.ai/en/skill/sprite-sheet-creator-eb5e1b?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink) without local setup or a `FAL_KEY`, or follow [Getting Started](#getting-started) to run it locally.
+
 ## Demo
 
 ### Side-Scroller Sprite Sheets
@@ -69,6 +71,10 @@ npm run dev
 ```
 
 4. Open http://localhost:3000
+
+### Troubleshooting
+
+If character generation returns `{"error":"Failed to generate character"}`, check the `npm run dev` terminal for the full error details. Common causes are a missing `FAL_KEY` in `.env.local`, forgetting to restart `npm run dev` after editing `.env.local`, or an invalid/depleted key at https://fal.ai/dashboard/keys.
 
 ## Controls
 
